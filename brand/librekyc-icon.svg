@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="LibreKYC"><title>LibreKYC</title>
+  <!-- verb: confirmar · glyph: la mirilla · field #2E4E6A, glyph #F5F3EE -->
+  <rect id="campo" width="512" height="512" fill="#2E4E6A"/>
+  <path id="mirilla" fill="#F5F3EE" transform="translate(-26.35 -24.0) scale(23.529)" d="M8.6,20.4 L8.75,12.2 A5,5 0 1 1 15.25,12.2 L15.4,20.4 Z"/>
+</svg>
